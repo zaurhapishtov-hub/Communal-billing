@@ -216,5 +216,5 @@ id,apartment_id,period,enabled
 215,8,2026-08,false
 216,8,2026-09,false
 217,8,2026-10,true
-218,8,2026-11,false
+218,8,2026-11,true
 219,8,2026-12,false
