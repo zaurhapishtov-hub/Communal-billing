@@ -144,7 +144,7 @@ id,apartment_id,period,enabled
 143,2,2026-08,false
 144,2,2026-09,false
 145,2,2026-10,true
-146,2,2026-11,false
+146,2,2026-11,true
 147,2,2026-12,false
 148,3,2026-01,true
 149,3,2026-02,true
