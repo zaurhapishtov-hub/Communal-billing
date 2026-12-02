@@ -132,7 +132,7 @@ id,apartment_id,period,enabled
 131,5,2026-08,false
 132,5,2026-09,false
 133,5,2026-10,true
-134,5,2026-11,false
+134,5,2026-11,true
 135,5,2026-12,false
 136,2,2026-01,true
 137,2,2026-02,true
