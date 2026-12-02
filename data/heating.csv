@@ -180,7 +180,7 @@ id,apartment_id,period,enabled
 179,7,2026-08,false
 180,7,2026-09,false
 181,7,2026-10,true
-182,7,2026-11,false
+182,7,2026-11,true
 183,7,2026-12,false
 184,9,2026-01,true
 185,9,2026-02,true
